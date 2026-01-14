@@ -1,16 +1,63 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Card Design
 
-Currently, two official plugins are available:
+A simple card design created for learning or understanding the use of components and props uses Tailwind to style the UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**React.js** 
 
-## Expanding the ESLint configuration
+**Vite FrameWork**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**TailWind**
+
+
+## Screenshot
+<img width="1901" height="931" alt="Screenshot 2026-01-14 232851" src="https://github.com/user-attachments/assets/4386f018-c6ab-4a53-b842-6f2e58e43f75" />
+
+
+
+## Copy Structure 
+ 
+01 **Create your project**  
+
+npm create vite@latest my-project
+cd my-project
+
+02 **Install Tailwind CSS**
+
+npm install tailwindcss @tailwindcss/vite
+
+03 **Configure the Vite plugin**
+
+paste same code in your vite.config.ts file 
+
+import { defineConfig } from 'vite'
+
+import react from '@vitejs/plugin-react'
+
+import tailwindcss from '@tailwindcss/vite'
+
+
+export default defineConfig({
+
+  plugins: [react(), tailwindcss()],
+  
+})
+
+
+04 **Run**
+
+npm run dev
+
+
+
+
+## License
+
+Specify the license under which you’re sharing the project.
+E.g., MIT License — or whichever you prefer.
+## Contact / Author
+
+Rajat Pandey https://github.com/RajatPandey10 – creator/maintainer of this project
